@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autoah",
+  "version": "${version}",
+  "name": "AutoAH",
+  "description": "Автоматически выставляет выбранные предметы на аукцион (/ah sell) и перевыставляет их по таймеру. Меню на Right Shift.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.autoah.AutoAhClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
